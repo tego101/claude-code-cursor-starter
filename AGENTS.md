@@ -14,7 +14,7 @@ file short. Multi-step procedures live in skills, not here.
 - Never commit secrets, `.env` files, private keys, or credentials.
 - Do not run destructive git or shell commands (`git push --force` to a default branch, `git reset --hard`, `rm -rf` outside the repo) unless the user clearly asked for that exact command.
 
-## Skills in this lite repo
+## Skills in this starter repo
 
 If these skills are installed, use them instead of restating the procedure:
 

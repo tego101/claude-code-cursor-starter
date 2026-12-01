@@ -66,7 +66,7 @@ Then, in that project:
 
 Hook and skill formats follow current Claude Code docs: [hooks](https://code.claude.com/docs/en/hooks-guide), [hooks reference](https://code.claude.com/docs/en/hooks), and [skills](https://code.claude.com/docs/en/skills).
 
-## What Lite does not include
+## What the starter does not include
 
 On purpose, so the paid kit still has a reason to exist:
 
