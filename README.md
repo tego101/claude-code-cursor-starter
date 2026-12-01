@@ -2,7 +2,7 @@
 
 A free, MIT-licensed subset of the setup I actually use with Claude Code and Cursor: three checklist skills, two Cursor rules, and a hook that formats a file after the agent edits it.
 
-I made this. I'm Jay. It is not affiliated with Anthropic, Cursor, OpenCode, Vercel, or Meta.
+I made this. I'm tego101. It is not affiliated with Anthropic, Cursor, OpenCode, Vercel, or Meta.
 
 This is **not** the full Ship-Ready kit. The paid kit has twelve skills, four subagents, more hooks (including typecheck-on-stop), a model-picking guide, an OpenCode install path, and an optional Next.js starter. Lite is the useful starter I can give away without handing over the whole pack.
 
