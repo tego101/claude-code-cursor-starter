@@ -22,4 +22,4 @@ If these skills are installed, use them instead of restating the procedure:
 - Add tests: `/write-tests`
 - Pre-merge or end-of-task checks: `/ship-check`
 
-This is Ship-Ready Lite, a free subset. It does not include the full skill set, subagents, or extra hooks.
+This is the free Claude Code + Cursor Starter, a subset of the paid Ship-Ready Kit. It does not include the full skill set, subagents, or extra hooks.

@@ -1,15 +1,17 @@
-# Ship-Ready Lite
+# Claude Code + Cursor Starter (free)
+
+_Formerly `ship-ready-lite`. Not affiliated with getshipready or its "Ship-Ready Lite"._
 
 A free, MIT-licensed subset of the setup I actually use with Claude Code and Cursor: three checklist skills, two Cursor rules, and a hook that formats a file after the agent edits it.
 
 I made this. I'm tego101. It is not affiliated with Anthropic, Cursor, OpenCode, Vercel, or Meta.
 
-This is **not** the full Ship-Ready kit. The paid kit has twelve skills, four subagents, more hooks (including typecheck-on-stop), a model-picking guide, an OpenCode install path, and an optional Next.js starter. Lite is the useful starter I can give away without handing over the whole pack.
+This is **not** the full Ship-Ready kit. The paid kit has twelve skills, four subagents, more hooks (including typecheck-on-stop), a model-picking guide, an OpenCode install path, and an optional Next.js starter. This starter is the useful part I can give away without handing over the whole pack.
 
-- Full kit ($27): https://pexora.gumroad.com/l/fmryaf
+- **Upgrade: Ship-Ready Kit ($27):** https://pexora.gumroad.com/l/fmryaf
 - Bundle, kit plus a Next.js 16 starter ($49): https://pexora.gumroad.com/l/lporr
 
-## What's in Lite
+## What's in the starter
 
 | Piece | Path | What it does |
 | --- | --- | --- |
@@ -83,4 +85,4 @@ The paid Ship-Ready kit on Gumroad is a separate product under its own license. 
 
 ## Repository
 
-The public repo is https://github.com/tego101/ship-ready-lite
+The public repo is https://github.com/tego101/claude-code-cursor-starter

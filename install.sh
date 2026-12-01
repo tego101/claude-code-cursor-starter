@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Copy Ship-Ready Lite into a project. Writes only the lite files.
+# Copy the Claude Code + Cursor Starter into a project. Writes only the lite files.
 # Never writes to ~/.claude.
 set -euo pipefail
 
