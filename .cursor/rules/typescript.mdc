@@ -1,0 +1,11 @@
+---
+description: TypeScript standards for this repo
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+- Do not add `any` (or an unchecked `as` cast) to silence an error. Fix the type or ask.
+- Prefer `unknown` plus narrowing over `any` at boundaries (JSON, query params, form input).
+- Reuse types already in the repo. Do not invent a parallel type for the same data.
+- Public functions that are non-obvious get a short return type. Do not type-annotate every local.
+- Catch clauses must not swallow errors. Log or rethrow with context, following the project's error helper if one exists.

@@ -1,0 +1,12 @@
+---
+description: Core working rules for every session
+alwaysApply: true
+---
+
+- Follow `AGENTS.md` as the source of truth for this repo. Do not invent a second style guide in chat.
+- Read existing code before changing it. Do not invent APIs, file paths, or props.
+- Make the smallest change that solves the asked problem. No drive-by refactors or extra files.
+- After substantive edits, run the project's typecheck and the tests that cover the change.
+- Use a light model for search, renames, and changelogs; a mid model for implementation; the strongest model only for architecture, hard bugs, or major migrations. See `docs/MODEL-GUIDE.md` if it is present.
+- Never commit or print secrets, `.env` values, or private keys.
+- Do not run destructive git commands (`push --force` to main/master, `reset --hard`) unless the user asked for that exact command.
